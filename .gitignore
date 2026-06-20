@@ -1,4 +1,5 @@
 .gradle/
+android-sdk/
 build/
 */build/
 local.properties
