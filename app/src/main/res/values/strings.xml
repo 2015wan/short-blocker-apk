@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">专注拦截器</string>
+    <string name="accessibility_service_label">专注拦截器服务</string>
+    <string name="accessibility_service_description">检测抖音和快手是否进入前台，并在专注模式开启时返回桌面。</string>
+</resources>
